@@ -20,4 +20,6 @@ ___
 client.authenticate()
 ```
 Function to authenticate with the Epic Games API through exchange code. Recommended to do this straight after creating the FortniteClient instance to set the `access_token` attribute
+###### Returns
+``nil``
 ___
