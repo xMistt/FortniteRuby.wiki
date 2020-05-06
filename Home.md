@@ -17,7 +17,7 @@ client.authenticate()
 - `access_token` [String] - Access token which can be used to perform requests on the Epic Games API.
 - `refresh_token` [String] - Refresh token which can be used to refresh the access token after it expires.
 - `access_expires_at` [DateTime] - When the access token expires (recommended to refresh token at this time).
-- `refresh_expires_at` [DateTime] - When the refresh token expires.
+- `refresh_expires_at` [DateTime] - When the current refresh token expires.
 ___
 ```
 client.authenticate()
