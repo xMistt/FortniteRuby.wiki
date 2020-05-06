@@ -30,6 +30,8 @@ ___
 client.fetch_account(name)
 ```
 Function to fetch account information and returns a FortniteUser object.
+###### Parameters
+- `name` [String] - The account display name you want to find.
 ###### Returns
 [FortniteUser](https://github.com/xMistt/FortniteRuby/wiki/FortniteUser) object containing display_name, id, and external_auths.
 ___
