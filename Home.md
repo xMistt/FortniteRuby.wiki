@@ -13,8 +13,11 @@ client = FortniteClient.new(exchange_code="cade611bedc14c8dab0c68bcf4d5d692")
 client.authenticate()
 ```
 ###### Attributes
-- `display_name` - Display name of the Epic Games account.
-- `access_token` - Access token which can be used to perform requests on the Epic Games API.
+- `display_name` **[String]** - Display name of the Epic Games account.
+- `access_token` **[String]** - Access token which can be used to perform requests on the Epic Games API.
+- `refresh_token` **[String]** - Refresh token which can be used to refresh the access token after it expires.
+- `access_expires_at` **[DateTime]** - When the access token expires (refresh token at this time).
+- `refresh_expires_at` **[DateTime]** - When the refresh token expires.
 ___
 ```
 client.authenticate()
